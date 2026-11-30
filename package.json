@@ -1,0 +1,10 @@
+{
+  "name": "tip-jar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A tiny tip calculator web page.",
+  "scripts": {
+    "build": "node build.js",
+    "start": "node server.js"
+  }
+}
