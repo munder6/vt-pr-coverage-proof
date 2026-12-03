@@ -1,6 +1,6 @@
 document.getElementById('go').addEventListener('click', () => {
   const bill = Number(document.getElementById('bill').value);
   const pct = Number(document.getElementById('pct').value);
-  const tip = bill * pct / 10;
+  const tip = roundTip(bill * pct / 10, document.getElementById('roundup').checked);
   document.getElementById('out').textContent = 'Tip: ' + tip.toFixed(2);
 });
