@@ -4,3 +4,5 @@ document.getElementById('go').addEventListener('click', () => {
   const tip = roundTip(bill * pct / 10, document.getElementById('roundup').checked);
   document.getElementById('out').textContent = 'Tip: ' + tip.toFixed(2);
 });
+
+for (const b of document.querySelectorAll('#presets button')) b.addEventListener('click', () => usePreset(b.dataset.pct));
