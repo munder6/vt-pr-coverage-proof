@@ -6,3 +6,6 @@ button { border-radius: 10px; }
 
 /* merge-stop proof: a slightly larger title */
 h1 { font-size: 2.1rem; }
+
+#presets button { margin-right: 4px; }
+body.dark { background: #111; color: #eee; }

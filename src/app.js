@@ -6,3 +6,5 @@ document.getElementById('go').addEventListener('click', () => {
 });
 
 for (const b of document.querySelectorAll('#presets button')) b.addEventListener('click', () => usePreset(b.dataset.pct));
+
+document.getElementById('dark').addEventListener('change', (e) => document.body.classList.toggle('dark', e.target.checked));
