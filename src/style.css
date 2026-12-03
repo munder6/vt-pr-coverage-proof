@@ -3,3 +3,6 @@ label { display: block; margin: .5rem 0; }
 
 /* merge-stop proof: rounder buttons */
 button { border-radius: 10px; }
+
+/* merge-stop proof: a slightly larger title */
+h1 { font-size: 2.1rem; }
