@@ -8,10 +8,18 @@
   <label>Tip % <input id="pct" type="number" value="15"></label>
   <span id="presets"><button data-pct="10">10%</button> <button data-pct="15">15%</button> <button data-pct="20">20%</button></span>
   <label><input id="roundup" type="checkbox"> Round the tip up</label>
+  <div id="split" hidden>
+    <label>Split between <input id="people" type="number" value="1" min="1"> people</label>
+    <p id="each"></p>
+  </div>
   <button id="go">Calculate</button>
   <p id="out"></p>
+  <a id="receipt" href="#" onclick="const t = tipOf(); this.href = 'receipt.html?bill=' + t.bill + '&tip=' + t.tip.toFixed(2);">Print receipt</a>
+  <footer id="analytics" hidden>Analytics connected</footer>
+  <script src="config.js"></script>
   <script src="roundup.js"></script>
   <script src="presets.js"></script>
+  <script src="split.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

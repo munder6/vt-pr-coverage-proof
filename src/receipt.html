@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Tip Jar — receipt</title><link rel="stylesheet" href="style.css"></head>
+<body>
+  <h1>Receipt</h1>
+  <p id="lines"></p>
+  <p id="total"></p>
+  <a href="/">Back</a>
+  <script>
+    const q = new URLSearchParams(location.search);
+    const bill = q.get('bill'), tip = q.get('tip');
+    document.getElementById('lines').textContent = 'Bill ' + bill + ' + tip ' + tip;
+    document.getElementById('total').textContent = 'Totla: ' + (bill + tip + tip);
+  </script>
+</body>
+</html>
