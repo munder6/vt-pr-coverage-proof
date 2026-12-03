@@ -1,2 +1,5 @@
 body { font-family: sans-serif; margin: 2rem; }
 label { display: block; margin: .5rem 0; }
+
+/* merge-stop proof: rounder buttons */
+button { border-radius: 10px; }
