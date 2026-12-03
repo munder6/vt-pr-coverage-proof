@@ -6,8 +6,19 @@
   <h1>Tip Jar</h1>
   <label>Bill <input id="bill" type="number" value="50"></label>
   <label>Tip % <input id="pct" type="number" value="15"></label>
+  <label>People <input id="people" type="number" value="1" min="1"></label>
+  <label>Currency <select id="currency"></select></label>
   <button id="go">Calculate</button>
   <p id="out"></p>
+  <section>
+    <h2>Recent tips</h2>
+    <p id="history-empty">No tips yet.</p>
+    <ul id="history"></ul>
+    <button id="clear-history">Clear</button>
+  </section>
+  <script src="currency.js"></script>
+  <script src="split.js"></script>
+  <script src="history.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
