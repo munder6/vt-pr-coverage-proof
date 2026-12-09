@@ -10,7 +10,7 @@ document.getElementById('send').addEventListener('click', async () => {
   const { bill, tip } = currentTip();
   const r = await fetch('/api/receipt', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: document.getElementById('email').value, bill, tip }) });
   const j = await r.json();
-  out.textContent = r.ok ? `Receipt sent to ${j.to}` : j.error;
+  out.textContent = r.ok ? `Receipt sent to ${j.to} — check your inbox` : j.error;
 });
 
 document.getElementById('eur').addEventListener('click', async () => {
