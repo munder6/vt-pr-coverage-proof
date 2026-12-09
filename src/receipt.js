@@ -2,7 +2,7 @@
 function currentTip() {
   const bill = Number(document.getElementById('bill').value);
   const pct = Number(document.getElementById('pct').value);
-  return { bill, tip: roundTip(bill * pct / 10, document.getElementById('roundup').checked) };
+  return { bill, tip: roundTip(bill * pct / 100, document.getElementById('roundup').checked) };
 }
 
 document.getElementById('send').addEventListener('click', async () => {
